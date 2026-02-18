@@ -1,0 +1,22 @@
+<mat-toolbar>
+  <span><strong>M</strong>ahesh <strong>P</strong>roduct <strong>M</strong>anagement</span>
+
+  <span class="example-spacer"></span>
+  <div class="main-nav">
+    <button
+      matButton="tonal"
+      class="me-3"
+      routerLink="dashboard"
+      routerLinkActive="active"
+      [routerLinkActiveOptions]="{ exact: true }"
+    >
+      Home
+    </button>
+    <button matButton="tonal" class="ms-1" routerLink="productList" routerLinkActive="active">
+      Product List
+    </button>
+    <button matButton="tonal" class="ms-3" routerLink="cartList" routerLinkActive="active">
+      Cart
+    </button>
+  </div>
+</mat-toolbar>
